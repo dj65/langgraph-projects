@@ -34,7 +34,7 @@ Before running this project, ensure you have the following installed:
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
+git clone git@github.com:dj65/langgraph-projects.git
 cd langgraph-projects
 ```
 
